@@ -36,4 +36,6 @@
 | [devsecops-pipeline-demo](https://github.com/Ghiloufi1998/devsecops-pipeline-demo) | Node.js API with a complete DevSecOps pipeline: lint, tests, Docker build, Trivy scanning, GHCR publish |
 | [terraform-aws-infra](https://github.com/Ghiloufi1998/terraform-aws-infra) | Reusable Terraform modules (VPC, S3+CloudFront static site) with CI validation on every PR |
 
+The pipeline and platform repos are wired together: the CI-built, Trivy-scanned image is published to [GHCR](https://github.com/Ghiloufi1998/devsecops-pipeline-demo/pkgs/container/devsecops-pipeline-demo) and deployed by ArgoCD in the GitOps platform.
+
 > ⚡ These repos are small by design: each one demonstrates a production practice end-to-end and can be cloned and run locally.
